@@ -1,21 +1,54 @@
-# 💫 About Me:
-👋 Hi, My name is Kevin and I'm an entry level front-end developer
+<a href="https://cheriachery.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1400&color=CF0A0A&vCenter=true&width=620&height=40&lines=Kevin+Jose+Cheriachery;I+build+secure+software;...and+the+systems+that+run+it." alt="Kevin Jose Cheriachery: I build secure software and the systems that run it." /></a>
 
+# 💫 About Me
+👋 Hi, I'm **Kevin**, a security-minded developer based in Sydney, Australia.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kevin.jose.c) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kevin-jose-c)
+- 🛡️ I build secure software and the systems that run it. Threat model first, then code.
+- 💼 Previously **Application Developer** at Ecloto Designs and **Intern** at Truuth.
+- 🎓 Master of IT in Cybersecurity, Macquarie University.
+- 🔭 Currently building a GitHub Actions pipeline for my [hardened guestbook](https://cheriachery.com/work/guestbook).
+- 📫 Open to junior **AppSec** and **DevSecOps** roles. Full working rights in Australia.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kevinjosec&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=kevinjosec&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinjosec&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🌐 Socials
+[![Portfolio](https://img.shields.io/badge/cheriachery.com-CF0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cheriachery.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-jose-c/)
+[![CV](https://img.shields.io/badge/CV-111111?style=for-the-badge&logo=readdotcv&logoColor=white)](https://cheriachery.com/Kevin-Jose-CV.pdf)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinjosecheriachery@gmail.com)
 
-### ✍️ Coding moto
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+# 💻 Tech Stack
+
+**🛡️ Security**<br/>
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-111111?style=flat-square&logo=gnometerminal&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
+
+**🧱 Build**<br/>
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+**⚙️ Ops**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) ![iptables](https://img.shields.io/badge/iptables-111111?style=flat-square&logo=linux&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+# 🚀 Featured Work
+| | Project | Highlights |
+|---|---|---|
+| 🔒 | **[Hardened cloud deployment](https://cheriachery.com/work/guestbook)** | Deployed and secured by hand on a cloud Linux server. SSL Labs **A** · **0** known vulnerabilities · **6×** faster builds |
+| 🧾 | **[VeriFile](https://github.com/kevinjosec/verifile)** | Tells you what a file really is, and whether anyone changed it. On [PyPI](https://pypi.org/project/verifile/): `pip install verifile` |
+| ⛪ | **[Church portal](https://cheriachery.com/work/church-portal)** | Public site plus a private portal for ~150 students and 20 teachers. RBAC, secured against NoSQL injection |
+
+# ✍️ Latest Write-ups
+- 🌐 [Going live: DNS, two firewalls and a three-line Caddyfile](https://cheriachery.com/blog/guestbook-going-live)
+- 🐘 [PHP2Shell, five days in](https://cheriachery.com/blog/cve-2026-109618-109619)
+- 🧾 [Designing VeriFile: a threat model for a file-integrity tool](https://cheriachery.com/blog/verifile-threat-model)
+- 🤖 [Mr Robot CTF: chaining five weaknesses to root](https://cheriachery.com/blog/mr-robot-ctf-tryhackme)
+- 🚩 More TryHackMe rooms in [tryhackme-writeups](https://github.com/kevinjosec/tryhackme-writeups)
+
+# 📊 GitHub Stats
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kevinjosec&show_icons=true&hide_border=true&bg_color=00000000&title_color=CF0A0A&icon_color=CF0A0A&text_color=6B6B6B&include_all_commits=false&count_private=false" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinjosec&layout=compact&hide_border=true&bg_color=00000000&title_color=CF0A0A&text_color=6B6B6B" alt="Top languages" />
+</p>
+<img src="https://streak-stats.demolab.com/?user=kevinjosec&hide_border=true&background=00000000&ring=CF0A0A&fire=CF0A0A&currStreakLabel=CF0A0A&sideLabels=6B6B6B&dates=6B6B6B&currStreakNum=6B6B6B&sideNums=6B6B6B&stroke=D0D0D0" alt="GitHub streak" />
+
+### 🧭 Coding motto
+> *A pipeline that automates something you don't understand only makes the same mistakes faster.*
 
 ---
 [![](https://visitcount.itsvg.in/api?id=kevinjosec&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
